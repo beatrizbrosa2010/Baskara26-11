@@ -1,0 +1,11 @@
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\bin\Debug\CalculadoraB.exe.config
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\bin\Debug\CalculadoraB.exe
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\bin\Debug\CalculadoraB.pdb
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.csproj.AssemblyReference.cache
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.csproj.SuggestedBindingRedirects.cache
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.Form1.resources
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.Properties.Resources.resources
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.csproj.GenerateResource.cache
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.csproj.CoreCompileInputs.cache
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.exe
+C:\Users\Senai.CATEAS21104172\Downloads\CalcBask\CalculadoraB\CalculadoraB\obj\Debug\CalculadoraB.pdb
